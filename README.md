@@ -214,19 +214,23 @@ pip wheel --no-deps --no-build-isolation -w dist .
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-This repository belongs to **Layer 1. Honest perception and grounded decisions** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
+This repository belongs to **Layer 1. Honest perception, prospect intelligence, and grounded decisions** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
 
 | Repository | Mechanical guarantee |
 | --- | --- |
-| [decision-spec](https://github.com/MarkLernReBar/decision-spec) | YAML decision compiler with selection over generation, probability-mass scoring, and abstention |
-| **conformal-discovery-bandit** (this repo) | Cold-start conformal threshold calibrator, 4-channel SPRT discovery bandit, and SQLite decision-drift ledger |
-| [evidence-web](https://github.com/MarkLernReBar/evidence-web) | Per-hop DNS-pinned SSRF fetch, HTTP 200 CAPTCHA/shedding guard, and CDP render checks |
-| [fact-truth-spine](https://github.com/MarkLernReBar/fact-truth-spine) | Prompt-injection HTML sanitizer and normalized-offset UUIDv5 fact-revision spine |
-| [mail-oracle](https://github.com/MarkLernReBar/mail-oracle) | Pure-Python async RFC 1035 DNS checks, 4-tier email lattice, and `fv=0` receipts |
-| [measured-osint-skills](https://github.com/MarkLernReBar/measured-osint-skills) | Six holdout-measured OSINT playbooks with binding precision and yield receipts |
-| [agent-bandit-policy](https://github.com/MarkLernReBar/agent-bandit-policy) | Bounded contextual-bandit step selection, early-stop guardrails, and SQLite audit logs |
+| [prospect-engine](https://github.com/MarkLernReBar/prospect-engine) | Provider-agnostic B2B prospect research and enrichment plugin for Claude, Codex, Cursor, and Antigravity (8 skills, 10 MCP tools) |
+| [domain-footprint-probe](https://github.com/MarkLernReBar/domain-footprint-probe) | Zero-LLM operational software fingerprinter, static-plus-XHR inventory counter, zero-eval recipe compiler, and public registry clients |
+| [localcrawl](https://github.com/MarkLernReBar/localcrawl) | Self-hosted, SSRF-hardened Firecrawl-compatible API, CLI, Python SDK, and MCP server |
+| **conformal-discovery-bandit** (this repo) | Cold-start conformal threshold calibrator, 4-channel SPRT discovery bandit, and ground-truth-free decision-drift ledger |
+| [decision-spec](https://github.com/MarkLernReBar/decision-spec) | YAML decision compiler with selection over generation and conformal calibration |
+| [evidence-web](https://github.com/MarkLernReBar/evidence-web) | SSRF DNS-pinned web fetch, HTTP 200 CAPTCHA guards, and CDP render checks |
+| [quotebank](https://github.com/MarkLernReBar/quotebank) | Zero-AWS TypeScript HMAC search relays, R2 Page Bank, DO pacer, and 0ms quote verification |
+| [fact-truth-spine](https://github.com/MarkLernReBar/fact-truth-spine) | Prompt-injection HTML sanitizer, exact-offset UUIDv5 fact spine, 6-stage eligibility DAG, and 9-dim supply safety |
+| [mail-oracle](https://github.com/MarkLernReBar/mail-oracle) | Pure-Python RFC 1035 DNS topology, 4-tier email lattice, and zero-false-verified QA |
+| [measured-osint-skills](https://github.com/MarkLernReBar/measured-osint-skills) | Holdout-measured OSINT agent skills with explicit refusal contracts |
+| [mobile-intel-waterfall](https://github.com/MarkLernReBar/mobile-intel-waterfall) | 4-tier early-stop mobile discovery waterfall with cached Twilio Lookup validation |
 
-Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
+Explore all 6 layers and the complete 50-repository architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
 
 ## License
